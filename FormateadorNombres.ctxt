@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=FormateadorNombres
+comment0.text=\r\n\ Formatea\ nombres\ y\ los\ escribe\ o\ devuelve\ en\ el\ formato\ correcto\r\n\ \r\n\ @author\ Marina\ \r\n\ @version\ 1.0\r\n
+comment1.params=nombre
+comment1.target=java.lang.String\ formatearNombres(java.lang.String)
+comment1.text=\r\n\ M\u00E9todo\ para\ corregir\ la\ escritura\ de\ los\ nombres\r\n
+numComments=2
